@@ -4,8 +4,11 @@ import sys
 
 
 def greet(name: str) -> str:
-    """``Hello, <name>!`` 형식의 인사말을 반환한다."""
-    return f"Hello, {name}!"
+    """``Hello, <name>!`` 형식의 인사말을 반환한다.
+
+    앞뒤 공백을 지운 이름이 비면 ``world``를 쓴다.
+    """
+    return f"Hello, {name.strip() or 'world'}!"
 
 
 def main() -> int:
