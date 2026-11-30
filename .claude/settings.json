@@ -1,8 +1,5 @@
 {
   "hooks": {
-    "PostToolUse": [
-      { "matcher": "Edit|Write",
-        "hooks": [{ "type": "command", "command": "\"$CLAUDE_PROJECT_DIR\"/scripts/ruff_gate.sh" }] }
-    ]
+    "PostToolUse": [{ "matcher": "Edit|Write", "hooks": [{ "type": "command", "command": "\"$CLAUDE_PROJECT_DIR\"/scripts/ruff_gate.sh" }] }]
   }
 }
