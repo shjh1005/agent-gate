@@ -6,7 +6,7 @@ Claude Code(Opus 5, 유료 구독), hook은 `.claude/settings.json`에 연결. �
 
 ## Ruff 관문 기록
 
-편집 후 hook과 커밋 때 pre-commit이 실행됐고 잡힌 위반은 없었다.
+관문 스크립트와 커밋 때의 pre-commit이 실행되었다. 잡힌 위반 없음.
 
 ```text
 $ ./scripts/ruff_gate.sh
